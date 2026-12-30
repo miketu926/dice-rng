@@ -102,14 +102,12 @@ function App() {
   )
 
   // scroll screen when new dices are populated
-  useLayoutEffect(
-    () =>
-      window.scrollTo({
-        top: document.body.scrollHeight,
-        behavior: 'smooth',
-      }),
-    [diceStack.length]
-  )
+  useLayoutEffect(() => {
+    window.scrollTo({
+      top: document.body.scrollHeight,
+      behavior: 'smooth',
+    })
+  }, [diceStack.length])
 
   // register space bar to roll
   useEffect(() => {
